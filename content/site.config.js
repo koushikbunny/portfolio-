@@ -9,7 +9,7 @@ window.KJ_SITE = {
 
   /* The live address of the site once deployed (no trailing slash).
      Used for social-preview and canonical links, e.g. 'https://koushik.github.io/portfolio' */
-  siteUrl: '',
+  siteUrl: 'https://koushikbunny.github.io/portfolio-',
 
   /* ── SHOWREEL ───────────────────────────────────────────────────────────
      Local file:   src: 'assets/video/showcase-03.mp4'
