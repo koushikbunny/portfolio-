@@ -1,0 +1,14 @@
+{
+  "name": "koushik-jamboju-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio of Koushik Jamboju — static site, no runtime dependencies.",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "optimize": "node tools/optimize.mjs",
+    "check": "node tools/build.mjs --check",
+    "build": "node tools/build.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

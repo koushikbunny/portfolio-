@@ -1,0 +1,134 @@
+{
+  "_help": "Maps a project id to the ORIGINAL file(s) it is built from. Run `npm run optimize` after editing. Paths are relative to sourceRoot. Originals are never modified.",
+  "sourceRoot": "..",
+  "og": {
+    "from": "showcase-03"
+  },
+  "items": [
+    {
+      "id": "showcase-03",
+      "type": "video",
+      "src": "anime edits/show case 3.mp4",
+      "crf": 23,
+      "maxWidth": 1280,
+      "posterAt": 0.5
+    },
+    {
+      "id": "dental-explainer",
+      "type": "video",
+      "src": "show case 2.mp4",
+      "posterAt": 0.45
+    },
+    {
+      "id": "mayuri-speech",
+      "type": "video",
+      "src": "anime edits/mayuri speech.mp4"
+    },
+    {
+      "id": "megumi-gojo",
+      "type": "video",
+      "src": "anime edits/MEGUMI GOJO.mp4"
+    },
+    {
+      "id": "informational-02",
+      "type": "video",
+      "src": "informational video 2.mov"
+    },
+    {
+      "id": "promotional-01",
+      "type": "video",
+      "src": "promotional video 1.mp4"
+    },
+    {
+      "id": "ramp-walk",
+      "type": "video",
+      "src": "ramp walk male.mp4"
+    },
+    {
+      "id": "stylecraft",
+      "type": "video",
+      "src": "stylecraftfinal1.mp4"
+    },
+    {
+      "id": "the-paradise",
+      "type": "images",
+      "src": [
+        "posters/paradise.jpg",
+        "posters/paradise 2.png"
+      ]
+    },
+    {
+      "id": "siloris-rate-card",
+      "type": "images",
+      "src": [
+        "posters/rate card.png",
+        "posters/rate card 2.png",
+        "posters/rate card 3.png"
+      ]
+    },
+    {
+      "id": "roll-the-dice",
+      "type": "images",
+      "src": [
+        "posters/roll the dice.png"
+      ]
+    },
+    {
+      "id": "oryn-doc",
+      "type": "images",
+      "src": [
+        "logos/oryn chtabot final.png",
+        "logos/oryn final.png",
+        "logos/Oryn Doc sribble.png",
+        "logos/ORYN short logo.png",
+        "logos/OY final.png"
+      ]
+    },
+    {
+      "id": "charango",
+      "type": "audio",
+      "src": "music production/charango.wav"
+    },
+    {
+      "id": "ethnic",
+      "type": "audio",
+      "src": "music production/ethnic.wav"
+    },
+    {
+      "id": "showcase-reel",
+      "type": "video",
+      "src": "sample reel.mp4"
+    },
+    {
+      "id": "informational-03",
+      "type": "video",
+      "src": "informational 3.mp4"
+    },
+    {
+      "id": "bgmi-chal-bombay",
+      "type": "images",
+      "src": [
+        "posters/bgmi thumbnail.png"
+      ]
+    },
+    {
+      "id": "bgmi-kaam-25",
+      "type": "images",
+      "src": [
+        "posters/kaam 25.png"
+      ]
+    },
+    {
+      "id": "phase",
+      "type": "images",
+      "src": [
+        "posters/PHASEPHASE.png"
+      ]
+    },
+    {
+      "id": "flute",
+      "type": "audio",
+      "src": "music production/flute.wav"
+    }
+  ]
+}
